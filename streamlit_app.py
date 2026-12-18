@@ -45,6 +45,3 @@ if ingredients_list:
     if time_to_insert:
         session.sql(my_insert_stmt).collect()
         st.success('Your Smoothie is ordered, ' + name_on_order + '!', icon="✅")
-```[cite: 15]
-
-Replace everything in **`streamlit_app.py`** on GitHub, click **Commit changes**, and refresh your Streamlit app tab. Each fruit you pick will now display its own **Nutrition Information** heading and table.
